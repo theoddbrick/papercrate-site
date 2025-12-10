@@ -1,0 +1,9 @@
+# robots.txt for papercrate.app
+# https://developers.google.com/search/docs/crawling-indexing/robots/intro
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://papercrate.app/sitemap.xml
+

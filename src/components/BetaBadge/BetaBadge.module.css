@@ -1,0 +1,107 @@
+.badge {
+  position: relative;
+  display: inline-flex;
+  text-decoration: none;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.badge:hover {
+  transform: translateY(-3px);
+}
+
+.badge:hover .glow {
+  opacity: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: 1rem 1.75rem;
+  background: linear-gradient(135deg, #1D1D1F 0%, #2C2C2E 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-xl);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #FF9500 0%, #FF6B00 100%);
+  border-radius: var(--radius-lg);
+  color: white;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.iconWrapper svg {
+  width: 22px;
+  height: 22px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.action {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: white;
+  letter-spacing: -0.01em;
+}
+
+.glow {
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, #FF9500 0%, #FF6B00 50%, #FF9500 100%);
+  border-radius: var(--radius-xl);
+  opacity: 0;
+  z-index: 0;
+  transition: opacity var(--transition-base);
+  filter: blur(10px);
+}
+
+/* Compact variant for footer/small spaces */
+.compact {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 0.75rem 1.25rem;
+  background: linear-gradient(135deg, #FF9500 0%, #FF6B00 100%);
+  color: white;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.compact:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 149, 0, 0.4);
+  color: white;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 149, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 149, 0, 0);
+  }
+}

@@ -1,0 +1,24 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 0.625rem 1.25rem;
+  background: rgba(46, 125, 50, 0.08);
+  color: #2E7D32;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(46, 125, 50, 0.15);
+  letter-spacing: 0.01em;
+}
+
+.badge svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ai {
+  background: rgba(0, 122, 255, 0.08);
+  color: var(--color-accent);
+  border-color: rgba(0, 122, 255, 0.15);
+}

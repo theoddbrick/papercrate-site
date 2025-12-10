@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      width: 1200px;
+      height: 630px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #FDF9F3 0%, #F0EBE3 100%);
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+      overflow: hidden;
+    }
+    
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    
+    .icon {
+      width: 140px;
+      height: 140px;
+      border-radius: 28px;
+      box-shadow: 0 12px 40px rgba(0, 122, 255, 0.25);
+    }
+    
+    .name {
+      font-size: 72px;
+      font-weight: 700;
+      color: #1D1D1F;
+      letter-spacing: -0.03em;
+    }
+    
+    .tagline {
+      font-size: 32px;
+      font-weight: 400;
+      color: #424245;
+      margin-top: -8px;
+    }
+    
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      background: #E8F4FF;
+      border: 2px solid rgba(0, 122, 255, 0.15);
+      border-radius: 100px;
+      margin-top: 8px;
+    }
+    
+    .badge-icon {
+      font-size: 22px;
+      color: #007AFF;
+    }
+    
+    .badge-text {
+      font-size: 22px;
+      font-weight: 600;
+      color: #007AFF;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="actual_app_icon.png" alt="papercrate" class="icon">
+    <div class="name">papercrate</div>
+    <div class="tagline">AI Document Scanner for iOS</div>
+    <div class="badge">
+      <span class="badge-icon">✦</span>
+      <span class="badge-text">On-Device AI • Privacy First</span>
+    </div>
+  </div>
+</body>
+</html>
+
+
