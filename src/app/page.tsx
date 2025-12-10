@@ -1,5 +1,5 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import Image from "next/image";
 import {
   Camera,
   CheckCircle2,
@@ -10,7 +10,7 @@ import {
   Globe,
   GraduationCap,
   Home as HomeIcon,
-  Image,
+  Image as LucideImage,
   Layers,
   Linkedin,
   Lock,
@@ -63,7 +63,7 @@ export default function Home() {
         "Use your iPhone camera with VisionKit. Auto-detects edges, corrects perspective, and enhances clarity. Multi-page scanning supported.",
     },
     {
-      icon: Image,
+      icon: LucideImage,
       title: "Import from Photos",
       description:
         "Select up to 10 images from your photo library. Perfect for documents you've already captured.",
@@ -302,11 +302,13 @@ export default function Home() {
             </div>
             <div className={styles.storyAuthor}>
               <div className={styles.authorInfo}>
-                <img
+                <Image
                   src="/joseph-headshot.jpg"
                   alt="Joseph Tsao"
                   className={styles.authorAvatar}
-                  loading="lazy"
+                  width={400}
+                  height={400}
+                  priority={false}
                 />
                 <div className={styles.authorDetails}>
                   <span className={styles.authorName}>Joseph Tsao</span>
@@ -350,10 +352,13 @@ export default function Home() {
           <div className={styles.captureLayout}>
             <div className={styles.capturePhoneWrapper}>
               <div className={styles.capturePhone}>
-                <img
+                <Image
                   src="/screenshot-docscan.jpg"
                   alt="VisionKit camera scanning a document with automatic edge detection"
-                  loading="lazy"
+                  width={1170}
+                  height={2532}
+                  className={styles.fullImage}
+                  priority={false}
                 />
               </div>
               <span className={styles.capturePhoneCaption}>
@@ -523,10 +528,13 @@ export default function Home() {
             <BetaBadge />
           </div>
           <div className={styles.trustVisual}>
-            <img
+            <Image
               src="/screenshot-sync-devices.png"
               alt="papercrate sync across devices"
-              loading="lazy"
+              width={1600}
+              height={900}
+              className={styles.fullImage}
+              priority={false}
             />
           </div>
         </div>
